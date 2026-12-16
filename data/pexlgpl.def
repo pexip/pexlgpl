@@ -12428,6 +12428,7 @@ EXPORTS
     gst_tracer_factory_get_tracer_type
     gst_tracer_factory_get_type
     gst_tracer_get_type
+    gst_tracer_hook_flags_get_type
     gst_tracer_record_get_type
     gst_tracer_record_log
     gst_tracer_record_new
@@ -12436,6 +12437,7 @@ EXPORTS
     gst_tracer_value_scope_get_type
     gst_tracing_get_active_tracers
     gst_tracing_register_hook
+    gst_tracing_register_hook_full
     gst_tx_feedback_get_type
     gst_tx_feedback_meta_api_get_type
     gst_tx_feedback_meta_get_info
